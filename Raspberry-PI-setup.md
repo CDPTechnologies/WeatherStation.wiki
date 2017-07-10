@@ -142,7 +142,7 @@ Write `sudo apt-get install i2c-tools` wait for it to finish.
 If a prompt comes up press y and enter.
 Write `i2cdetect -l` you should see something like this.   
 `i2c-1   i2c             bcm2835 I2C adapter                     I2C adapter`
-If the first field isn't i2c-1 write that down you'll need that later.  
+If the first field isn't `i2c-1` write that down you'll need that later.  
 If something went wrong repeat the steps before.
 
 Congratulations you should be finished with configuring your weather outposts.
