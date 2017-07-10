@@ -4,7 +4,7 @@ The main goal of the project is to provide a simple application with GUI to outp
 ## Structure
 1. Inside - Application to read information from sense hat sensors.
 2. Outside - Application to read information from sense hat sensors which are placed outside.
-3. GUI - Provide a graphical representation of the data which is inputted from the sensors placed outside and inside.
+3. GUI - Provide a graphical representation of the data which is inputted from the sensors placed at different locations.
 
 #### Device selection from the network
 Firstly,  we need to select our raspberry pies and give them information which one is gonna run which application.  
