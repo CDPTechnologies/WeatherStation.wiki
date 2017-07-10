@@ -90,7 +90,7 @@ Default login credentials
 >username:pi  
 >password:raspberry  
 
-***Repeat this step for all your raspberry pies***
+*** Make sure to write down all the IPs of all the raspberry pies they are needed in further steps ***
 #### Wifi
 Make sure you have your wifi details written down.  
 We are gonna use nano editor for this part if you're experienced with any other editor feel free to use it.  
@@ -146,7 +146,7 @@ If the first field isn't i2c-1 write that down you'll need that later.
 If something went wrong repeat the steps before.
 
 Congratulations you should be finished with configuring your weather outposts.
-Now write `sudo reboot` and ***repeat these steps for your other outposts***.
+Now write `sudo reboot` and ***Repeat these steps for your other outposts***.
 
 ### Desktop Environment
 ***This step is only for the raspberry pi with the display***  
@@ -154,7 +154,7 @@ We need to install desktop environment for your control post for it to display t
 Write `sudo apt-get install lxde-core lxappearance` and wait for it to finish.
 Then write `sudo apt-get install lightdm` and wait for it to finish.  
 
-If thats all done you should be done with your raspberry pi configuration.
+If that's all done you should be done with your raspberry pi configuration.
 
 
 
