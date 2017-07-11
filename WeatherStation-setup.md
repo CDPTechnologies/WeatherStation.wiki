@@ -42,4 +42,4 @@ If all is correct should look like this.
 ___
 # License
 
-This project will run for 1 hour in trial mode. For more licensing info [click here.](http://cdpstudio.com/licensedcost/)
+This project will run for 1 hour in trial mode. For more licensing info [click here.](http://cdpstudio.com/home-edition/#rpi-practical)
