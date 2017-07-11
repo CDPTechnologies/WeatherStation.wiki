@@ -8,7 +8,7 @@ The main goal of the project is to provide a simple application with GUI to outp
 
 #### Device selection from the network
 Firstly,  we need to select our Raspberry Pi-s and give them information which one is gonna run which application.  
-For that press configure on the left sidebar.Should look like this  
+For that press configure on the left sidebar. Should look like this  
 
 ![](http://i.imgur.com/F5gBdXZ.png)
 *Under Networks tab press select on Ethernet row and wait for the CDP Studio to scan your network.*  
