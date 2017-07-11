@@ -10,7 +10,7 @@ The main goal of the project is to provide a simple application with GUI to outp
 Firstly,  we need to select our raspberry pies and give them information which one is gonna run which application.  
 For that press configure on the left sidebar.Should look like this  
 
-![](http://i.imgur.com/e7046zy.png)
+![](http://i.imgur.com/Ff0CQDs.png)
 *Under Networks tab press select on Ethernet row and wait for the CDP Studio to scan your network.*  
 ![](http://i.imgur.com/OSlGDoF.png)
 Find Your raspberry pi devices from the device list and add the usernames and passwords so that CDPStudio can connect to them.
