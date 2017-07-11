@@ -1,6 +1,6 @@
 # Important Information
 For you to make your own weather station you need the following items:
-* raspberry pi model B x 3
+* Raspberry Pi model B x 3
 * sense-hat shields x 2
 * micro SD card x 3
 * micro SD card adapter x 1
@@ -26,7 +26,7 @@ If that is not the case you should connect the small ribbon cable to the small c
 Take out your four wires and your one ribbon cable.
 
 - Screw in the standoffs onto your raspberry pie
->[image of standoffs on Rasberry Pie]
+>[image of standoffs on Rasberry Pi]
 - Connect the ribbon cable. From the seven-inch display to your Raspberry Pi.
 >[Image of Ribbon Cable]
 - Look at the following pin layout and connect the wires to their location. __The color of the wires does not matter.__
