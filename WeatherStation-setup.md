@@ -35,5 +35,6 @@ If all is correct should look like this.
 
 ### UI
 
+![](http://i.imgur.com/R6mNlWo.png)
 
 ### Routing
