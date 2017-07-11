@@ -46,7 +46,7 @@ For this tutorial, we are gonna use "raspbian Jessie lite" which is downloadable
 ___It is suggested for beginners to download the beginner version from the Raspberry Pi official website and follow the guide from there.___
 
 If you have finished downloading your "raspbian Jessie lite".  
-The next thing you need is an SD card flashing tool
+The next thing you need is an SD card flashing tool.  
 In this tutorial, we are gonna use *Etcher version 1.0.0* which is suggested by raspberry pi.
 ![](http://i.imgur.com/v9fozh0.png)
 
