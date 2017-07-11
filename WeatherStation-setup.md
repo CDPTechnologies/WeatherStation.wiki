@@ -21,7 +21,7 @@ Move to application tab and select the devices for your applications.
 GUI should be placed on the device that uses a display. Inside and Outside should be placed on devices that are outposts.  
 If you have everything done it should look like this.
 ![](http://i.imgur.com/yszmnHs.png)
-**Make sure you have the Raspberry Pi kit installed. If not then **
+**Make sure you have the Raspberry Pi kit installed. If not then select from the help menu, the package manager then "add or remove components" and expand the CDP X.X.X list. Select Raspberry Pi 32bit kit and click next**
 
 #### Adapter
 CDPStudio uses i2c module to get information from the sensor. For that, to work you have to specify the adapter location.
