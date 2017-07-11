@@ -38,3 +38,8 @@ If all is correct should look like this.
 
 ### Routing
 ![](http://i.imgur.com/U9PnQT2.png)
+
+___
+# License
+
+This project will run for 1 hour in trial mode. For more licensing info [click here.](http://cdpstudio.com/licensedcost/)
