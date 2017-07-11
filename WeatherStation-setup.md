@@ -7,7 +7,7 @@ The main goal of the project is to provide a simple application with GUI to outp
 3. GUI - Provide a graphical representation of the data which is inputted from the sensors placed at different locations.
 
 #### Device selection from the network
-Firstly,  we need to select our raspberry pies and give them information which one is gonna run which application.  
+Firstly,  we need to select our Raspberry Pi-s and give them information which one is gonna run which application.  
 For that press configure on the left sidebar.Should look like this  
 
 ![](http://i.imgur.com/F5gBdXZ.png)
@@ -16,7 +16,7 @@ For that press configure on the left sidebar.Should look like this
 Find Your Raspberry Pi devices from the device list and add the usernames and passwords so that CDPStudio can connect to them.
 ![](http://i.imgur.com/X1Ncq41.png)
 If you have inserted correct information for your devices. It should show you the vendor name and MAC address.
-Next step is to give each raspberry pi their application which is done in Application tab  
+Next step is to give each Raspberry Pi their application which is done in Application tab  
 Move to application tab and select the devices for your applications.
 GUI should be placed on the device that uses a display. Inside and Outside should be placed on devices that are outposts.  
 If you have everything done it should look like this.
