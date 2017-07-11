@@ -44,7 +44,7 @@ To change the default meter you need to change to following values.
 
 ### Routing
 ![](http://i.imgur.com/U9PnQT2.png)
-
+* You can use cdpRouting to link your graphical elements with your signals.
 ___
 # Running
 To Start, the project right click "weatherstationsystem" and press run.
