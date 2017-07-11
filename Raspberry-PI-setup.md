@@ -45,7 +45,7 @@ Yellow for SCL and Green for SDA.
 For this tutorial, we are gonna use "raspbian Jessie lite" which is downloadable from Rasberry Pi official website. 
 ___It is suggested for beginners to download the beginner version from the Raspberry Pi official website and follow the guide from there.___
 
-If you have finished downloading your "raspbian Jessie lite"
+If you have finished downloading your "raspbian Jessie lite".  
 The next thing you need is an SD card flashing tool
 In this tutorial, we are gonna use *Etcher version 1.0.0* which is suggested by raspberry pi.
 ![](http://i.imgur.com/v9fozh0.png)
@@ -107,7 +107,7 @@ To save file press CTRL+X.
 #### Static IP
 ***Open up your cmd and write ipconfig and look for a Default Gateway line and write the value of that down.***  
 
-Write `sudo nano /etc/dhcpcd.conf` to your command line.Press CTRL+W and CTRL+V to get to the bottom of the file.  
+Write `sudo nano /etc/dhcpcd.conf` to your command line. Press CTRL+W and CTRL+V to get to the bottom of the file.  
 Edit the lines within code block with your information.  
 `interface wlan0  
 static ip_address=Raspberrypi ip  
