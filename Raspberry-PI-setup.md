@@ -33,8 +33,6 @@ Take out your four wires and your one ribbon cable.
 
 ![](https://pinout.xyz/resources/raspberry-pi-pinout.png)
 
->[image of raspberry pi gpio]
-
 For this example, black was used for GND and red for 5V output. 
 Yellow for SCL and Green for SDA.
 * GND: pin 6
