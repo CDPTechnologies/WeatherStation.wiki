@@ -75,7 +75,7 @@ For this tutorial, we are gonna use ***IPScanner*** which is easy and portable.
 ![](http://i.imgur.com/1uiLP4o.png)
 *Press Scan*  
 ***For easier detection it is suggested to connect only one Rasberry Pi to the internet at this time.***  
-If raspberry pi is correctly connected to the internet. The list should contain it this way.  
+If Raspberry Pi is correctly connected to the internet. The list should contain it this way.  
 ![](http://i.imgur.com/mqos9CU.png)  
 Now that you have your IP. We're gonna access it with Putty which is an SSH client.
 #### Putty
