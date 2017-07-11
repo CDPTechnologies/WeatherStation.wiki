@@ -88,7 +88,7 @@ Default login credentials
 >username:pi  
 >password:raspberry  
 
-*** Make sure to write down all the IPs of all the raspberry pies they are needed in further steps ***
+***Make sure to write down all the IPs of all the Raspberry Pi-s they are needed in further steps***
 #### Wifi
 Make sure you have your wifi details written down.  
 We are gonna use nano editor for this part if you're experienced with any other editor feel free to use it.  
