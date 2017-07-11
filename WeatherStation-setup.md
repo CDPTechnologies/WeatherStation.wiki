@@ -40,6 +40,9 @@ If all is correct should look like this.
 ![](http://i.imgur.com/U9PnQT2.png)
 
 ___
+# Running
+To Start, the project right click "weatherstationsystem" and press run.
+___
 # License
 
 This project will run for 1 hour in trial mode. For more licensing info [click here.](http://cdpstudio.com/home-edition/#rpi-practical)
