@@ -10,7 +10,7 @@ Unpack your two Raspberry Pi-es for your weather outposts and two sense hat shie
 
 For this step, you need a cross head screwdriver.
 
-Install your sense hat shields to you two Raspberry Pi-es.
+Install your sense hat shields to you two Raspberry Pi-s.
 
 - Screw in the standoffs onto your sense hat.
 ![](http://i.imgur.com/Nd8dIOy.jpg)
@@ -47,7 +47,7 @@ ___It is suggested for beginners to download the beginner version from the Raspb
 
 If you have finished downloading your "raspbian Jessie lite".  
 The next thing you need is an SD card flashing tool.  
-In this tutorial, we are gonna use *Etcher version 1.0.0* which is suggested by raspberry pi.
+In this tutorial, we are gonna use *Etcher version 1.0.0* which is suggested by Raspberry Pi.
 ![](http://i.imgur.com/v9fozh0.png)
 
 ***Repeat this step for all your SD cards***
@@ -57,7 +57,7 @@ In this tutorial, we are gonna use *Etcher version 1.0.0* which is suggested by 
 
 Raspberry Pi model b has built in wifi support but you have to configure it first.
 
-**Plug in your ethernet cable and power cable to your raspberry pi.**
+**Plug in your ethernet cable and power cable to your Raspberry Pi.**
 
 Wait for the light array on your sense hat module to stop working.
 
