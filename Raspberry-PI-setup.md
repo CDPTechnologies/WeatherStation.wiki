@@ -6,11 +6,11 @@ For you to make your own weather station you need the following items:
 * micro SD card adapter x 1
 # Assembly
 ### Weather outposts
-Unpack your two raspberry pies for your weather outposts and two sense that shields.
+Unpack your two raspberry pies for your weather outposts and two sense hat shields.
 
 For this step, you need a cross head screwdriver.
 
-Install your sense that shields to you two raspberry pies.
+Install your sense hat shields to you two raspberry pies.
 
 - Screw in the standoffs onto your sense hat.
 >[image of standoffs]
