@@ -147,7 +147,7 @@ Congratulations you should be finished with configuring your weather outposts.
 Now write `sudo reboot` and ***Repeat these steps for your other outposts***.
 
 ### Desktop Environment
-***This step is only for the raspberry pi with the display***  
+***This step is only for the Raspberry Pi with the display***  
 We need to install desktop environment for your control post for it to display the GUI.  
 Write `sudo apt-get install lxde-core lxappearance` and wait for it to finish.
 Then write `sudo apt-get install lightdm` and wait for it to finish.  
