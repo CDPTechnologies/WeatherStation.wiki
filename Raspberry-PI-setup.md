@@ -28,7 +28,7 @@ Take out your four wires and your one ribbon cable.
 - Screw in the standoffs onto your touchscreen shield
 ![](http://i.imgur.com/l5AJ3Le.jpg)
 - Connect the ribbon cable. From the seven-inch display to your Raspberry Pi.
-![](http://i.imgur.com/jiLJYnm.jpg)
+![](https://image.ibb.co/cLQKcv/hiinamaagia.jpg)
 - Look at the following pin layout and connect the wires to their location. __The color of the wires does not matter.__
 
 ![](https://pinout.xyz/resources/raspberry-pi-pinout.png)
