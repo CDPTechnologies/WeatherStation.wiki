@@ -35,6 +35,11 @@ If all is correct should look like this.
 
 ### UI
 ![](http://i.imgur.com/CnUZQ9D.png)
+To change the default meter you need to change to following values.
+* minValue - Minimal value on the meter
+* maxValue - Maximum value on the meter
+* textPrefix - Prefix on the meter
+* textSuffix - Suffix on the meter 
 
 
 ### Routing
