@@ -13,9 +13,9 @@ For this step, you need a cross head screwdriver.
 Install your sense hat shields to you two Raspberry Pi-es.
 
 - Screw in the standoffs onto your sense hat.
->[image of standoffs]
+![](http://i.imgur.com/Nd8dIOy.jpg)
 - Connect the sense hat to your Raspberry Pi and screw in the last screws.
->[image of raspberry pi with sense hat]
+![](http://i.imgur.com/ZtDJQSs.jpg)
 ***
 ### Control post
 For this step, you should unpack your touchscreen display and your last raspberry pi and a screwdriver.
@@ -26,9 +26,8 @@ If that is not the case you should connect the small ribbon cable to the small c
 Take out your four wires and your one ribbon cable.
 
 - Screw in the standoffs onto your raspberry pie
->[image of standoffs on Rasberry Pi]
 - Connect the ribbon cable. From the seven-inch display to your Raspberry Pi.
->[Image of Ribbon Cable]
+![](http://i.imgur.com/jiLJYnm.jpg)
 - Look at the following pin layout and connect the wires to their location. __The color of the wires does not matter.__
 
 ![](https://pinout.xyz/resources/raspberry-pi-pinout.png)
