@@ -18,7 +18,7 @@ Install your sense hat shields to you two Raspberry Pi-s.
 ![](http://i.imgur.com/ZtDJQSs.jpg)
 ***
 ### Control post
-For this step, you should unpack your touchscreen display and your last raspberry pi and a screwdriver.
+For this step, you should unpack your touchscreen display and your last Raspberry Pi and a screwdriver.
 
 You should have some assembly already done from the factory. There should be a board on the back of the display with a small ribbon cable connected from display to the connector on the top of the board.
 If that is not the case you should connect the small ribbon cable to the small connector on top of the board.
