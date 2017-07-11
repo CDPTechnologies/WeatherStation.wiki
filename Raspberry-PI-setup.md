@@ -6,15 +6,15 @@ For you to make your own weather station you need the following items:
 * micro SD card adapter x 1
 # Assembly
 ### Weather outposts
-Unpack your two raspberry pies for your weather outposts and two sense hat shields.
+Unpack your two Raspberry Pi-es for your weather outposts and two sense hat shields.
 
 For this step, you need a cross head screwdriver.
 
-Install your sense hat shields to you two raspberry pies.
+Install your sense hat shields to you two Raspberry Pi-es.
 
 - Screw in the standoffs onto your sense hat.
 >[image of standoffs]
-- Connect the sense hat to your raspberry pi and screw in the last screws.
+- Connect the sense hat to your Raspberry Pi and screw in the last screws.
 >[image of raspberry pi with sense hat]
 ***
 ### Control post
@@ -112,7 +112,7 @@ To save file press CTRL+X.
 Write `sudo nano /etc/dhcpcd.conf` to your command line.Press CTRL+W and CTRL+V to get to the bottom of the file.  
 Edit the lines within code block with your information.  
 `interface wlan0  
-static ip_address=raspberrypi ip  
+static ip_address=Raspberrypi ip  
 static routers=gateway  
 static domain_name_servers=gateway`
 
@@ -127,7 +127,7 @@ write `sudo nano /etc/apt/sources.list`
 ![](http://i.imgur.com/ombg4vi.png)  
 Remove the # in front of deb-src and save the file
 
-To make sure your raspberry pi is on the latest updates it's recommended to write `sudo apt-get update` and `sudo apt-get upgrade` to the command line and wait for them to finish.  
+To make sure your Raspberry Pi is on the latest updates it's recommended to write `sudo apt-get update` and `sudo apt-get upgrade` to the command line and wait for them to finish.  
 If a prompt comes up press y and enter.
 
 
@@ -154,7 +154,7 @@ We need to install desktop environment for your control post for it to display t
 Write `sudo apt-get install lxde-core lxappearance` and wait for it to finish.
 Then write `sudo apt-get install lightdm` and wait for it to finish.  
 
-If that's all done you should be done with your raspberry pi configuration.
+If that's all done you should be done with your Raspberry Pi configuration.
 
 
 
