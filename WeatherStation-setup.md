@@ -41,6 +41,7 @@ To change the default meter you need to change to following values.
 * textPrefix - Prefix on the meter
 * textSuffix - Suffix on the meter 
 
+For more information about [GUI](https://www.youtube.com/watch?v=aSqWojuo-RU)
 
 ### Routing
 ![](http://i.imgur.com/U9PnQT2.png)
