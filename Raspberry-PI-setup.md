@@ -1,20 +1,20 @@
 # Important Information
 For you to make your own weather station you need the following items:
 * Raspberry Pi model B x 3
-* Sense hat shields x 2
+* Sense HAT shields x 2
 * micro SD card x 3
 * micro SD card adapter x 1
 # Assembly
 ### Weather outposts
-Unpack your two Raspberry Pi-es for your weather outposts and two sense hat shields.
+Unpack your two Raspberry Pi-es for your weather outposts and two sense HAT shields.
 
 For this step, you need a cross head screwdriver.
 
-Install your sense hat shields to you two Raspberry Pi-s.
+Install your sense HAT shields to you two Raspberry Pi-s.
 
-- Screw in the standoffs onto your sense hat.
+- Screw in the standoffs onto your sense HAT.
 ![](http://i.imgur.com/Nd8dIOy.jpg)
-- Connect the sense hat to your Raspberry Pi and screw in the last screws.
+- Connect the sense HAT to your Raspberry Pi and screw in the last screws.
 ![](http://i.imgur.com/ZtDJQSs.jpg)
 ***
 ### Control post
@@ -59,7 +59,7 @@ Raspberry Pi model b has built in wifi support but you have to configure it firs
 
 **Plug in your ethernet cable and power cable to your Raspberry Pi.**
 
-Wait for the light array on your sense hat module to stop working.
+Wait for the light array on your sense HAT module to stop working.
 
 Next step is to locate at which network address your Rasberry Pi is at.  
 You can do this either looking up the IP from the router or scan the network.
