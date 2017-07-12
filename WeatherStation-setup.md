@@ -2,8 +2,8 @@
 The main goal of the project is to provide a simple application with GUI to output information from sensors with graphs and graph history.
 
 ## Structure
-1. Inside - Application to read information from sense hat sensors.
-2. Outside - Application to read information from sense hat sensors which are placed outside.
+1. Inside - Application to read information from sense HAT sensors.
+2. Outside - Application to read information from sense HAT sensors which are placed outside.
 3. GUI - Provide a graphical representation of the data which is inputted from the sensors placed at different locations.
 
 #### Device selection from the network
