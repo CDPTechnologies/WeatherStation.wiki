@@ -1,4 +1,4 @@
-Simple weather station using Raspberry PI-s and CDP Framework
+Simple weather station using Raspberry PI-s and CDP Framework ![CDP Studio logo](http://cdpstudio.com/Userfiles/Upload/images/logo.png)
 
 The goal of the project is to use CDP Framework to make a simple and easy to use weather station while using Raspberry PI-s and [Sense HAT](https://www.raspberrypi.org/products/sense-hat/) sensors
 
