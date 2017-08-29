@@ -11,9 +11,9 @@ This project uses [CDP Studio](http://cdpstudio.com/) in conjunction with CDP Fr
   
 
 ## Additional Info  
-Inside - Application to read information from sense HAT sensors.
-Outside - Application to read information from sense HAT sensors which are placed outside.
-GUI - Provide a graphical representation of the data which is inputted from the sensors placed at different locations.
+Inside - Application to read information from sense HAT sensors.  
+Outside - Application to read information from sense HAT sensors which are placed outside.  
+GUI - Provide a graphical representation of the data which is inputted from the sensors placed at different locations.  
 
 ### System Diagram
 ![](http://i.imgur.com/8QBca2J.png)  
