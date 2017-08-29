@@ -1,10 +1,20 @@
-![CDP Studio logo](http://cdpstudio.com/Userfiles/Upload/images/logo.png)
 
-Simple weather station using Raspberry PI-s and CDP Framework 
+![CDP Studio logo](http://cdpstudio.com/Userfiles/Upload/images/logo.png)  
+Welcome to the WeatherStation wiki!
 
-The goal of the project is to use CDP Framework to make a simple and easy to use weather station while using Raspberry PI-s and [Sense HAT](https://www.raspberrypi.org/products/sense-hat/) sensors
+## Introduction  
+The goal of the project is to use CDP Framework to make a simple and easy to use weather station while using Raspberry PI-s and [Sense HAT](https://www.raspberrypi.org/products/sense-hat/) sensors  
 
-Optional: You can make the same weather station with two Raspberry PI-s and sense HAT-s then the GUI part of the system would run on your computer. 
+You can make the same weather station with two Raspberry PI-s and sense HAT-s then the GUI part of the system would run on your computer.  
+
+This project uses [CDP Studio](http://cdpstudio.com/) in conjunction with CDP Framework to easily solve this problem. Check the [components](https://github.com/CDPTechnologies/CoolerBox/wiki/Components) page for the components suggested in this project.     
+  
+
+## Additional Info  
+GUI is for the Graphical User Interface  
+Inside is for the inside weather outpost  
+Outside is for the outside weather outpost  
 
 ### System Diagram
-![](http://i.imgur.com/8QBca2J.png)
+![](http://i.imgur.com/8QBca2J.png)  
+
